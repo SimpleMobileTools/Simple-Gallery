@@ -1410,6 +1410,7 @@ class ViewPagerActivity : SimpleActivity(), ViewPager.OnPageChangeListener, View
     override fun onPageSelected(position: Int) {
         if (mPos != position) {
             mPos = position
+            checkOrientation()
             updateActionbarTitle()
             refreshMenuItems()
             scheduleSwipe()
